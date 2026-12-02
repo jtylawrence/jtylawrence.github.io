@@ -2,7 +2,7 @@
 title: "Research"
 ---
 
-> **Interests**: Analysis; Partial Differential Equations; Scattering Theory
+> **Interests**: Partial Differential Equations, Scattering Theory, Inverse Problems, Spectral Theory
 
 ### Master's Work
 
@@ -15,6 +15,8 @@ This project is primarily concerned with the sharp constants in the weak $(1,1)$
 :::
 
 ### Talks Given
+
++ Graduate Student Seminar, University of Missouri, *Introduction to Scattering Theory*, Fall 2026
 
 + Graduate Student Seminar, University of Missouri, *Best Constants for the Hardy-Littlewood Maximal Theorem*, Fall 2024 [[slides](files/HardyLittlewood_slides.pdf)]
 

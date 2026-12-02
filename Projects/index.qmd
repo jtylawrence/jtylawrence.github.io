@@ -6,9 +6,8 @@ title: "Projects"
 
 ### Current
 
-I am currently reading through [*Spectral Theory: Basic Concepts and Applications*](https://link.springer.com/book/10.1007/978-3-030-38002-1) by D. Borthwick.
-
 ### Past
+In Spring 2025I am currently reading through [*Spectral Theory: Basic Concepts and Applications*](https://link.springer.com/book/10.1007/978-3-030-38002-1) by D. Borthwick.
 
 In Fall 2025, I read through chapters 2 and 3 of [*Mathematical Theory of Scattering Resonances*](https://bookstore.ams.org/gsm-200/) by S. Dyatlov and M. Zworksi.
 
